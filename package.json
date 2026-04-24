@@ -1,0 +1,31 @@
+{
+  "name": "knex-clickhouse-dialect",
+  "version": "0.1.0",
+  "description": "Knex.js dialect for ClickHouse (HTTP interface)",
+  "main": "lib/index.js",
+  "files": [
+    "lib/"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "knex",
+    "clickhouse",
+    "dialect",
+    "sql",
+    "query-builder"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "peerDependencies": {
+    "knex": "^2.5.1"
+  },
+  "dependencies": {
+    "@clickhouse/client": "^1.18.2"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5",
+    "knex": "^2.5.1"
+  }
+}
